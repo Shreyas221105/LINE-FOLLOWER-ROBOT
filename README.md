@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # STM32G474RE Line-Following Robot — Real-Time Control & Telemetry Dashboard
 
 Production-grade robotics control station for monitoring, tuning, visualizing, and debugging the NUCLEO-G474RE line-following robot over ESP32-C3 BLE UART (or direct ST-LINK USB VCP).
@@ -166,3 +167,6 @@ PATH="/Applications/STM32CubeIDE.app/Contents/Eclipse/plugins/com.st.stm32cube.i
 | Using direct ST-LINK USB cable instead of BLE | Go to **Diagnostics & Logs**, click **Scan Ports**, and select `/dev/cu.usbmodem*` (`LPUART1`, 115200 baud). |
 | Wheel RPM stays `0` while PWM > 45% (`STALL_SUSPECTED`) | Robot wheels are stalled, battery voltage is low, or `PB8`/`PB9` encoder wires are disconnected. |
 | Robot oscillates rapidly on straight track | Lower `Kp` (e.g. `6.0 -> 4.5`) or increase `Kd` (e.g. `15.0 -> 20.0`) using the PD tuning sliders. |
+=======
+# LINE-FOLLOWER-ROBOT
+>>>>>>> 709abe03c8438acb495a39d9713c865904601e8a
