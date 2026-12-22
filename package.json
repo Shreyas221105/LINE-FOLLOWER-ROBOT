@@ -1,0 +1,13 @@
+{
+  "name": "line-followy-control-station",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Real-time robotics telemetry and control dashboard for STM32G474RE line-following robot",
+  "scripts": {
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "dev:backend": "./backend/.venv/bin/python -m backend.main",
+    "test:backend": "./backend/.venv/bin/python -m pytest -v backend/tests",
+    "test:frontend": "npm --prefix frontend run build"
+  }
+}

@@ -1,0 +1,39 @@
+# OS / Editor
+.DS_Store
+*.swp
+*.swo
+.vscode/
+
+# Secrets / local config
+.env
+*.local
+
+# Python / FastAPI backend
+backend/.venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+
+# Frontend / Node
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+*.tsbuildinfo
+
+# STM32CubeIDE build artifacts
+Debug/
+Release/
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.su
+*.cyclo
+*.launch
+.mxproject
